@@ -1,0 +1,11 @@
+{
+  "name": "playwright-grabdocs-test",
+  "version": "1.0.0",
+  "description": "End-to-end Playwright test for GrabDocs.com",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0"
+  }
+}
